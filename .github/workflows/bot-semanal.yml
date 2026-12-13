@@ -11,16 +11,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout code
-      uses: actions/checkout@v3
+      uses: actions/checkout@v4  # ✅ Actualizado de v3 a v4
     
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v5  # ✅ Actualizado de v4 a v5
       with:
-        python-version: '3.10'
+        python-version: '3.11'  # ✅ Versión más estable
     
     - name: Install dependencies
       run: |
         pip install python-telegram-bot==20.7 pandas yfinance numpy requests
     
     - name: Run bot
+      env:
+        TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        CHAT_ID: ${{ secrets.CHAT_ID }}
       run: python bot_inversor.py
