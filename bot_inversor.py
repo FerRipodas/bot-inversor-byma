@@ -31,9 +31,9 @@ warnings.filterwarnings('ignore')
 # ==========================================
 # CONFIGURACIÓN - MODIFICÁ ESTOS VALORES
 # ==========================================
-   import os
-   TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', 'TOKEN_POR_DEFECTO')
-   CHAT_ID = os.environ.get('CHAT_ID', 'CHAT_ID_POR_DEFECTO')
+import os
+TELEGRAM_TOKEN = os.environ.get('TELEGRAM_TOKEN', 'TOKEN_POR_DEFECTO')
+CHAT_ID = os.environ.get('CHAT_ID', 'CHAT_ID_POR_DEFECTO')
 
 ACCIONES = [
     "GGAL.BA", "YPFD.BA", "PAMP.BA", "ALUA.BA", "TXAR.BA",
